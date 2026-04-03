@@ -15,10 +15,6 @@
     "cors": "^2.8.6",
     "express": "^5.2.1",
     "mongoose": "^9.3.3"
-  },
-
-  "engines": {
-    "node": "20.x"
   }
   
 }
